@@ -1,4 +1,5 @@
-# Drop The Ball
+Drop The Ball
+---
 
 드랍더볼의 상세를 적는 위키입니다.
 
